@@ -1,0 +1,26 @@
+/* General styling */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Product cards hover effect */
+.product-card .card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+/* Cart list styling */
+#cart-items li {
+  font-size: 0.95rem;
+}
+
+/* Make images consistent */
+.card-img-top {
+  object-fit: cover;
+  height: 180px;
+
+}
